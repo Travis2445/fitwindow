@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FitWindow</title>
+  <style>
+    body {
+      margin: 0;
+      width: 260px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #1b1b1f;
+      color: #f2f2f2;
+    }
+    .wrap {
+      padding: 14px;
+    }
+    h1 {
+      font-size: 14px;
+      font-weight: 600;
+      margin: 0 0 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    button#toggle-btn {
+      width: 100%;
+      padding: 10px 12px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #fff;
+      background: #3b82f6;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button#toggle-btn:hover {
+      background: #2563eb;
+    }
+    p.help {
+      margin: 10px 0 0;
+      font-size: 11.5px;
+      line-height: 1.5;
+      color: #b7b7bd;
+    }
+    kbd {
+      background: #2c2c33;
+      border: 1px solid #45454e;
+      border-radius: 3px;
+      padding: 0 4px;
+      font-size: 11px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>⛶ FitWindow</h1>
+    <button id="toggle-btn" type="button">Toggle Fullscreen</button>
+    <p class="help">
+      FitWindow — fill the browser window with any video, no OS fullscreen.
+      Click the toolbar icon, press <kbd>Ctrl+Shift+F</kbd>, right-click a
+      video, or hover and click the ⛶ button. Press <kbd>Esc</kbd> to exit.
+    </p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

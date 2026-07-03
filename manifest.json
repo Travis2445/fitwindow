@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "FitWindow",
+  "version": "1.0.0",
+  "description": "Make the video you're watching fill the browser window — without OS-level fullscreen. Perfect for split-screen setups.",
+
+  "permissions": ["activeTab", "scripting", "contextMenus"],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "FitWindow",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+
+  "commands": {
+    "toggle-fullscreen": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+F",
+        "mac": "Command+Shift+F"
+      },
+      "description": "Toggle window fullscreen for the video on this page"
+    }
+  }
+}
