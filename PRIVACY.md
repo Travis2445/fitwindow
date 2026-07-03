@@ -7,6 +7,6 @@ explicitly invoke it (toolbar button, right-click menu, or keyboard shortcut).
 It requests no access to your browsing history, personal information, or any
 site you haven't actively invoked it on.
 
-Contact: [YOUR EMAIL HERE]
+Contact: sheltont2445@gmail.com
 
 Last updated: July 3, 2026
